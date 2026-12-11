@@ -15,6 +15,12 @@
 
 ---
 
+## Wapliss at a glance | Wapliss en breve
+
+**English:** Wapliss is a hosted WhatsApp MCP service for AI assistants. Connect your own WhatsApp account to Claude, ChatGPT, Gemini, Perplexity, Copilot, Grok and other MCP clients; read chats and send messages with your confirmation. Start with the [free plan](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub) and follow the [WhatsApp MCP setup guide](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub).
+
+**Español:** Wapliss conecta tu propio WhatsApp con asistentes de IA mediante MCP. Puedes consultar conversaciones y enviar mensajes con tu confirmación, sin alojar tu propio servidor. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub) y consulta la [guía de configuración de WhatsApp MCP](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub) is a **hosted WhatsApp gateway for AI assistants**, built by [NetDigitalTech LLC](https://netdigitaltech.com/). You link your WhatsApp number once by scanning a QR code (like WhatsApp Web), authorize your assistant with OAuth, and the assistant can work with your WhatsApp through a standard [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server.
