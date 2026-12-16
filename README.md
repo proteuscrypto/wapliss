@@ -13,6 +13,14 @@
   <a href="#faq">FAQ</a>
 </p>
 
+<p align="center">
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss"><img alt="Official MCP Registry: io.github.proteuscrypto/wapliss" src="https://img.shields.io/badge/MCP%20Registry-io.github.proteuscrypto%2Fwapliss-0a7cff"></a>
+  <a href="https://glama.ai/mcp/connectors/io.github.proteuscrypto/wapliss"><img alt="Listed on Glama" src="https://img.shields.io/badge/Glama-listed-6c47ff"></a>
+  <img alt="Remote MCP server, Streamable HTTP" src="https://img.shields.io/badge/remote%20MCP-Streamable%20HTTP-25d366">
+  <img alt="OAuth 2.1" src="https://img.shields.io/badge/auth-OAuth%202.1-555">
+  <a href="https://wapliss.com/precios?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub"><img alt="Free plan" src="https://img.shields.io/badge/plan-free-brightgreen"></a>
+</p>
+
 ---
 
 ## What is Wapliss?
@@ -32,6 +40,20 @@
 | Authorization | OAuth 2.1 with dynamic client registration and PKCE (S256), or a personal API key |
 | Scopes | `wapliss:mcp`, `whatsapp:read`, `whatsapp:write` |
 | REST API and webhooks | `https://wapliss.com/api/v1` (see [wapliss-api-examples](https://github.com/proteuscrypto/wapliss-api-examples)) |
+
+## Hosted vs. self-hosted WhatsApp MCP
+
+Most WhatsApp MCP servers on GitHub are **self-hosted**: you clone a repo, install dependencies, scan a QR code in a terminal and keep that computer running. Wapliss is the **hosted** option: one URL, OAuth in the browser, nothing to keep running.
+
+| | Self-hosted WhatsApp MCP | Wapliss (hosted) |
+| --- | --- | --- |
+| Setup | Clone, install, run a process, scan a QR in the terminal | Create an account, scan a QR on the web, paste one URL |
+| Works with web and mobile assistants (Claude.ai, ChatGPT) | Only if you expose your own server to the internet | Yes, it is a remote MCP server |
+| Uptime | Depends on your computer staying on | Managed 24/7 |
+| Voice notes and photos | Usually not processed | Transcription and image descriptions |
+| Cost | Free, your own hardware | Free plan; Pro for more chats and history |
+
+For an unbiased comparison of all the options (self-hosted, hosted and the official WhatsApp Cloud API), see [whatsapp-mcp-guide](https://github.com/proteuscrypto/whatsapp-mcp-guide).
 
 ## Quick start
 
@@ -174,6 +196,15 @@ Self-hosted projects run on your computer and stop when it sleeps; you maintain 
 
 **Which assistants work?**
 Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Antigravity), Perplexity, DeepSeek, GitHub Copilot, Grok, Microsoft 365 Copilot, Cursor, Claude Code, Codex and others.
+
+## Listed in
+
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss) as `io.github.proteuscrypto/wapliss` (this repository's [`server.json`](server.json))
+- [Glama MCP connectors](https://glama.ai/mcp/connectors/io.github.proteuscrypto/wapliss)
+- [mcpservers.org](https://mcpservers.org/search?query=wapliss)
+- [cursor.directory](https://cursor.directory/plugins/wapliss-whatsapp)
+- [TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
+- [LobeHub MCP](https://lobehub.com/mcp?q=wapliss)
 
 ## Related repositories
 
