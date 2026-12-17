@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss"><img alt="Official MCP Registry: io.github.proteuscrypto/wapliss" src="https://img.shields.io/badge/MCP%20Registry-io.github.proteuscrypto%2Fwapliss-0a7cff"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss"><img alt="Official MCP Registry: io.github.wapliss/wapliss" src="https://img.shields.io/badge/MCP%20Registry-io.github.proteuscrypto%2Fwapliss-0a7cff"></a>
   <a href="https://glama.ai/mcp/connectors/io.github.proteuscrypto/wapliss"><img alt="Listed on Glama" src="https://img.shields.io/badge/Glama-listed-6c47ff"></a>
   <img alt="Remote MCP server, Streamable HTTP" src="https://img.shields.io/badge/remote%20MCP-Streamable%20HTTP-25d366">
   <img alt="OAuth 2.1" src="https://img.shields.io/badge/auth-OAuth%202.1-555">
@@ -39,7 +39,7 @@
 | Transport | Streamable HTTP (MCP `2026-07-28` and `2025-11-25`) |
 | Authorization | OAuth 2.1 with dynamic client registration and PKCE (S256), or a personal API key |
 | Scopes | `wapliss:mcp`, `whatsapp:read`, `whatsapp:write` |
-| REST API and webhooks | `https://wapliss.com/api/v1` (see [wapliss-api-examples](https://github.com/proteuscrypto/wapliss-api-examples)) |
+| REST API and webhooks | `https://wapliss.com/api/v1` (see [wapliss-api-examples](https://github.com/wapliss/wapliss-api-examples)) |
 
 ## Hosted vs. self-hosted WhatsApp MCP
 
@@ -53,7 +53,7 @@ Most WhatsApp MCP servers on GitHub are **self-hosted**: you clone a repo, insta
 | Voice notes and photos | Usually not processed | Transcription and image descriptions |
 | Cost | Free, your own hardware | Free plan; Pro for more chats and history |
 
-For an unbiased comparison of all the options (self-hosted, hosted and the official WhatsApp Cloud API), see [whatsapp-mcp-guide](https://github.com/proteuscrypto/whatsapp-mcp-guide).
+For an unbiased comparison of all the options (self-hosted, hosted and the official WhatsApp Cloud API), see [whatsapp-mcp-guide](https://github.com/wapliss/whatsapp-mcp-guide).
 
 ## Quick start
 
@@ -66,14 +66,14 @@ For an unbiased comparison of all the options (self-hosted, hosted and the offic
 
 | Assistant | Where to add it | Package / guide |
 | --- | --- | --- |
-| **Claude** (web, desktop, mobile) | Settings → Connectors → **Add custom connector** → `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/claude) · [plugin repo](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude) |
-| **ChatGPT** | Settings → Apps / Connectors → developer mode → add MCP server `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/chatgpt) · [plugin repo](https://github.com/proteuscrypto/wapliss-for-chatgpt) |
-| **Gemini** | Gemini CLI / Antigravity: remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/gemini) · [repo](https://github.com/proteuscrypto/wapliss-for-gemini) |
-| **Perplexity** | Plugins → Add custom → Import from GitHub, or Connectors → Custom connector `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/perplexity) · [repo](https://github.com/proteuscrypto/wapliss-for-perplexity) |
-| **DeepSeek** (`dsh`) | Plugin from the DeepSeek plugin index | [guide](https://wapliss.com/en/deepseek) · [repo](https://github.com/proteuscrypto/wapliss-for-deepseek) |
-| **GitHub Copilot** (VS Code, CLI) | `mcp.json` with `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/copilot) · [repo](https://github.com/proteuscrypto/wapliss-for-copilot) |
-| **Grok** | Remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/grok) · [repo](https://github.com/proteuscrypto/wapliss-for-grok) |
-| **Microsoft 365 Copilot** | Agents Toolkit package | [repo](https://github.com/proteuscrypto/wapliss-for-m365-copilot) |
+| **Claude** (web, desktop, mobile) | Settings → Connectors → **Add custom connector** → `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/claude) · [plugin repo](https://github.com/wapliss/wapliss-whatsapp-for-claude) |
+| **ChatGPT** | Settings → Apps / Connectors → developer mode → add MCP server `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/chatgpt) · [plugin repo](https://github.com/wapliss/wapliss-for-chatgpt) |
+| **Gemini** | Gemini CLI / Antigravity: remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/gemini) · [repo](https://github.com/wapliss/wapliss-for-gemini) |
+| **Perplexity** | Plugins → Add custom → Import from GitHub, or Connectors → Custom connector `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/perplexity) · [repo](https://github.com/wapliss/wapliss-for-perplexity) |
+| **DeepSeek** (`dsh`) | Plugin from the DeepSeek plugin index | [guide](https://wapliss.com/en/deepseek) · [repo](https://github.com/wapliss/wapliss-for-deepseek) |
+| **GitHub Copilot** (VS Code, CLI) | `mcp.json` with `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/copilot) · [repo](https://github.com/wapliss/wapliss-for-copilot) |
+| **Grok** | Remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/grok) · [repo](https://github.com/wapliss/wapliss-for-grok) |
+| **Microsoft 365 Copilot** | Agents Toolkit package | [repo](https://github.com/wapliss/wapliss-for-m365-copilot) |
 | **Cursor, Claude Code, Codex, any MCP client** | Add a remote (Streamable HTTP) server | snippets below |
 
 ### Config snippets
@@ -129,7 +129,7 @@ Every tool declares MCP annotations (`readOnlyHint`, `destructiveHint`, `idempot
 - "Send the PDF at https://example.com/quote.pdf to Laura with the caption 'Quote as promised'."
 - "Create a poll in the team group: 'Meeting on Friday or Monday?'"
 
-More than 40 ready-to-use prompts: [whatsapp-ai-prompts](https://github.com/proteuscrypto/whatsapp-ai-prompts).
+More than 40 ready-to-use prompts: [whatsapp-ai-prompts](https://github.com/wapliss/whatsapp-ai-prompts).
 
 ## Plans
 
@@ -166,7 +166,7 @@ Discovery endpoints for agents and crawlers:
 - Protected resource: `https://wapliss.com/.well-known/oauth-protected-resource/mcp/v1`
 - LLM summary: `https://wapliss.com/llms.txt`
 - OpenAPI (REST): `https://wapliss.com/openapi.json`
-- Official MCP Registry name: `io.github.proteuscrypto/wapliss`
+- Official MCP Registry name: `io.github.wapliss/wapliss`
 
 ## Security and privacy
 
@@ -192,14 +192,14 @@ No. Like WhatsApp Web, the linked device keeps working when the phone is off for
 Assistants that respect MCP annotations ask before every send. Wapliss also enforces daily limits and blocks bulk sending.
 
 **How is this different from self-hosted WhatsApp MCP servers?**
-Self-hosted projects run on your computer and stop when it sleeps; you maintain the session and updates. Wapliss is hosted 24/7, uses OAuth so web and mobile assistants can connect, and adds voice-note transcripts, photo descriptions, files and a REST API. See the [WhatsApp MCP guide](https://github.com/proteuscrypto/whatsapp-mcp-guide) for a neutral comparison.
+Self-hosted projects run on your computer and stop when it sleeps; you maintain the session and updates. Wapliss is hosted 24/7, uses OAuth so web and mobile assistants can connect, and adds voice-note transcripts, photo descriptions, files and a REST API. See the [WhatsApp MCP guide](https://github.com/wapliss/whatsapp-mcp-guide) for a neutral comparison.
 
 **Which assistants work?**
 Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Antigravity), Perplexity, DeepSeek, GitHub Copilot, Grok, Microsoft 365 Copilot, Cursor, Claude Code, Codex and others.
 
 ## Listed in
 
-- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss) as `io.github.proteuscrypto/wapliss` (this repository's [`server.json`](server.json))
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss) as `io.github.wapliss/wapliss` (this repository's [`server.json`](server.json))
 - [Glama MCP connectors](https://glama.ai/mcp/connectors/io.github.proteuscrypto/wapliss)
 - [mcpservers.org](https://mcpservers.org/search?query=wapliss)
 - [cursor.directory](https://cursor.directory/plugins/wapliss-whatsapp)
@@ -210,16 +210,16 @@ Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Anti
 
 | Repository | What it is |
 | --- | --- |
-| [whatsapp-ai-prompts](https://github.com/proteuscrypto/whatsapp-ai-prompts) | 40+ prompts to use WhatsApp with AI assistants |
-| [wapliss-api-examples](https://github.com/proteuscrypto/wapliss-api-examples) | REST API and webhook examples (curl, Node.js, Python, n8n) |
-| [whatsapp-mcp-guide](https://github.com/proteuscrypto/whatsapp-mcp-guide) | How to connect WhatsApp to AI assistants with MCP: options, security, checklist |
-| [wapliss-whatsapp-for-claude](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude), [wapliss-for-chatgpt](https://github.com/proteuscrypto/wapliss-for-chatgpt), [wapliss-for-gemini](https://github.com/proteuscrypto/wapliss-for-gemini), [wapliss-for-perplexity](https://github.com/proteuscrypto/wapliss-for-perplexity), [wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek), [wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot), [wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok), [wapliss-for-m365-copilot](https://github.com/proteuscrypto/wapliss-for-m365-copilot) | Packages for each assistant |
+| [whatsapp-ai-prompts](https://github.com/wapliss/whatsapp-ai-prompts) | 40+ prompts to use WhatsApp with AI assistants |
+| [wapliss-api-examples](https://github.com/wapliss/wapliss-api-examples) | REST API and webhook examples (curl, Node.js, Python, n8n) |
+| [whatsapp-mcp-guide](https://github.com/wapliss/whatsapp-mcp-guide) | How to connect WhatsApp to AI assistants with MCP: options, security, checklist |
+| [wapliss-whatsapp-for-claude](https://github.com/wapliss/wapliss-whatsapp-for-claude), [wapliss-for-chatgpt](https://github.com/wapliss/wapliss-for-chatgpt), [wapliss-for-gemini](https://github.com/wapliss/wapliss-for-gemini), [wapliss-for-perplexity](https://github.com/wapliss/wapliss-for-perplexity), [wapliss-for-deepseek](https://github.com/wapliss/wapliss-for-deepseek), [wapliss-for-copilot](https://github.com/wapliss/wapliss-for-copilot), [wapliss-for-grok](https://github.com/wapliss/wapliss-for-grok), [wapliss-for-m365-copilot](https://github.com/wapliss/wapliss-for-m365-copilot) | Packages for each assistant |
 
 ## Support
 
 - Website: [wapliss.com](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub)
 - Email: commerce@netdigitaltech.com
-- Issues: [open an issue](https://github.com/proteuscrypto/wapliss/issues) in this repository
+- Issues: [open an issue](https://github.com/wapliss/wapliss/issues) in this repository
 
 ---
 

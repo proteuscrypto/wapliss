@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased (2026-12-16)
+
+- Repositories moved to the [wapliss](https://github.com/wapliss) GitHub organization (old `proteuscrypto/...` links redirect). Official MCP Registry name is now `io.github.wapliss/wapliss`; `io.github.proteuscrypto/wapliss` is deprecated.
+
 ## 1.1.0 (2026-12-16)
 
 - Official MCP Registry entry `io.github.proteuscrypto/wapliss` 1.1.0 now points to this repository; `server.json` added here for reference.
