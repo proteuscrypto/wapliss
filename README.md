@@ -66,14 +66,14 @@ For an unbiased comparison of all the options (self-hosted, hosted and the offic
 
 | Assistant | Where to add it | Package / guide |
 | --- | --- | --- |
-| **Claude** (web, desktop, mobile) | Settings → Connectors → **Add custom connector** → `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/claude) · [plugin repo](https://github.com/wapliss/wapliss-whatsapp-for-claude) |
-| **ChatGPT** | Settings → Apps / Connectors → developer mode → add MCP server `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/chatgpt) · [plugin repo](https://github.com/wapliss/wapliss-for-chatgpt) |
-| **Gemini** | Gemini CLI / Antigravity: remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/gemini) · [repo](https://github.com/wapliss/wapliss-for-gemini) |
-| **Perplexity** | Plugins → Add custom → Import from GitHub, or Connectors → Custom connector `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/perplexity) · [repo](https://github.com/wapliss/wapliss-for-perplexity) |
-| **DeepSeek** (`dsh`) | Plugin from the DeepSeek plugin index | [guide](https://wapliss.com/en/deepseek) · [repo](https://github.com/wapliss/wapliss-for-deepseek) |
-| **GitHub Copilot** (VS Code, CLI) | `mcp.json` with `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/copilot) · [repo](https://github.com/wapliss/wapliss-for-copilot) |
-| **Grok** | Remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/grok) · [repo](https://github.com/wapliss/wapliss-for-grok) |
-| **Microsoft 365 Copilot** | Agents Toolkit package | [repo](https://github.com/wapliss/wapliss-for-m365-copilot) |
+| **Claude** (web, desktop, mobile) | Settings → Connectors → **Add custom connector** → `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/claude) · [plugin repo](https://github.com/wapliss/whatsapp-for-claude) |
+| **ChatGPT** | Settings → Apps / Connectors → developer mode → add MCP server `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/chatgpt) · [plugin repo](https://github.com/wapliss/whatsapp-for-chatgpt) |
+| **Gemini** | Gemini CLI / Antigravity: remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/gemini) · [repo](https://github.com/wapliss/whatsapp-for-gemini) |
+| **Perplexity** | Plugins → Add custom → Import from GitHub, or Connectors → Custom connector `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/perplexity) · [repo](https://github.com/wapliss/whatsapp-for-perplexity) |
+| **DeepSeek** (`dsh`) | Plugin from the DeepSeek plugin index | [guide](https://wapliss.com/en/deepseek) · [repo](https://github.com/wapliss/whatsapp-for-deepseek) |
+| **GitHub Copilot** (VS Code, CLI) | `mcp.json` with `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/copilot) · [repo](https://github.com/wapliss/whatsapp-for-copilot) |
+| **Grok** | Remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/grok) · [repo](https://github.com/wapliss/whatsapp-for-grok) |
+| **Microsoft 365 Copilot** | Agents Toolkit package | [repo](https://github.com/wapliss/whatsapp-for-m365-copilot) |
 | **Cursor, Claude Code, Codex, any MCP client** | Add a remote (Streamable HTTP) server | snippets below |
 
 ### Config snippets
@@ -213,7 +213,7 @@ Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Anti
 | [whatsapp-ai-prompts](https://github.com/wapliss/whatsapp-ai-prompts) | 40+ prompts to use WhatsApp with AI assistants |
 | [wapliss-api-examples](https://github.com/wapliss/wapliss-api-examples) | REST API and webhook examples (curl, Node.js, Python, n8n) |
 | [whatsapp-mcp-guide](https://github.com/wapliss/whatsapp-mcp-guide) | How to connect WhatsApp to AI assistants with MCP: options, security, checklist |
-| [wapliss-whatsapp-for-claude](https://github.com/wapliss/wapliss-whatsapp-for-claude), [wapliss-for-chatgpt](https://github.com/wapliss/wapliss-for-chatgpt), [wapliss-for-gemini](https://github.com/wapliss/wapliss-for-gemini), [wapliss-for-perplexity](https://github.com/wapliss/wapliss-for-perplexity), [wapliss-for-deepseek](https://github.com/wapliss/wapliss-for-deepseek), [wapliss-for-copilot](https://github.com/wapliss/wapliss-for-copilot), [wapliss-for-grok](https://github.com/wapliss/wapliss-for-grok), [wapliss-for-m365-copilot](https://github.com/wapliss/wapliss-for-m365-copilot) | Packages for each assistant |
+| [whatsapp-for-claude](https://github.com/wapliss/whatsapp-for-claude), [whatsapp-for-chatgpt](https://github.com/wapliss/whatsapp-for-chatgpt), [whatsapp-for-gemini](https://github.com/wapliss/whatsapp-for-gemini), [whatsapp-for-perplexity](https://github.com/wapliss/whatsapp-for-perplexity), [whatsapp-for-deepseek](https://github.com/wapliss/whatsapp-for-deepseek), [whatsapp-for-copilot](https://github.com/wapliss/whatsapp-for-copilot), [whatsapp-for-grok](https://github.com/wapliss/whatsapp-for-grok), [whatsapp-for-m365-copilot](https://github.com/wapliss/whatsapp-for-m365-copilot) | Packages for each assistant |
 
 ## Support
 
